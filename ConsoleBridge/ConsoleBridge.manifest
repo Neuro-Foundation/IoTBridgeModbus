@@ -13,6 +13,7 @@
 	<Assembly fileName="libhostpolicy.so"/>
 	<Assembly fileName="libmscordaccore.so"/>
 	<Assembly fileName="libmscordbi.so"/>
+	<Assembly fileName="libSkiaSharp.so"/>
 	<Assembly fileName="libSystem.Globalization.Native.so"/>
 	<Assembly fileName="libSystem.IO.Compression.Native.so"/>
 	<Assembly fileName="libSystem.Native.so"/>
@@ -257,6 +258,7 @@
 	<Assembly fileName="WindowsBase.dll"/>
 	<From image="mcr.microsoft.com/dotnet/runtime-deps:8.0"/>
 	<Volume path="/var/lib/IoT Gateway"/>
+	<Variable name="FILES_DB_SALT" default="" label="Long random text used to encrypt passwords stored by the bridge. Required if creating nodes with passwords, such as XMPP Broker nodes. Keep it secret, and do not change it."/>
 	<Variable name="XMPP_HOST" default="" label="XMPP broker to connect to."/>
 	<Variable name="XMPP_PORT" default="5222" label="Optional Port number to use when connecting to host. (If C2S binding has been selected.) If not provided, the default port number will be used."/>
 	<Variable name="XMPP_USERNAME" default="" label="Name of account."/>
